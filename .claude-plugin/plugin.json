@@ -1,0 +1,23 @@
+{
+  "name": "martechdb",
+  "displayName": "MartechDB",
+  "description": "Find which marketing tools publish an official MCP server, see how ready each is for AI agents, and get the settings to connect one to Claude.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Growth Method Ltd",
+    "email": "support@martechdb.com",
+    "url": "https://martechdb.com/"
+  },
+  "homepage": "https://martechdb.com/",
+  "privacyPolicyUrl": "https://martechdb.com/privacy",
+  "repository": "https://github.com/stuartbrameld/martechdb-plugin",
+  "license": "MIT",
+  "keywords": [
+    "marketing",
+    "marketing tools",
+    "mcp",
+    "mcp servers",
+    "ai agents"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

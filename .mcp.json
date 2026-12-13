@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "martechdb": {
+      "type": "http",
+      "url": "https://martechdb.com/mcp"
+    }
+  }
+}
