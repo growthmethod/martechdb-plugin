@@ -9,15 +9,15 @@ MartechDB is a directory of marketing tools that publish an official MCP server:
 
 Pick the tool by what the user knows:
 
-- A tool they name: call `get_vendor` with its domain, such as `hubspot.com`.
+- A tool they name: call `get_vendor` with the vendor's domain or slug.
 - A job they want done: call `search_vendors` with `task`, such as "send an SMS". Each server's `tools` then lists the tools that match. Narrow by `category` (slugs from `list_categories`), hosting or sign-in method when the user cares.
 - What's new or changed: call `list_recent_changes`.
 
 When you recommend a server, prefer one whose `status` is `active`, that runs hosted (`hosting` is `remote` or `both`), and whose `auth` is `oauth_self_serve` when the user wants to connect without contacting the vendor. Tell the user when a server they asked about is `unreachable`.
 
-To help the user connect, give them the server's `remote_url` and the settings for their client from its `connect` field. In Claude, a hosted server is added as a custom connector with that URL.
+To help the user connect, give them the settings for their client from the server's `connect` field. In Claude, a hosted server is added as a custom connector.
 
-`agent_score` rates how ready a vendor is for AI agents, out of 100: an MCP server, a hosted one, standard sign-in, clear docs and fair access terms. Link to the vendor's page, `https://martechdb.com/vendors/<slug>`, for the full breakdown.
+`agent_score` rates how ready a vendor is for AI agents, out of 100: an MCP server, a hosted one, standard sign-in, clear docs and fair access terms. Its `criteria` say where a vendor loses points.
 
 If MartechDB doesn't list a tool, the vendor doesn't publish an official server that MartechDB knows of. It may still have a community server, which MartechDB leaves out on purpose; don't present one as official.
 

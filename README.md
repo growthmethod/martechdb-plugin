@@ -15,8 +15,8 @@ Nothing. MartechDB is free and needs no account or sign-in.
 
 ## What's inside
 
-- `.mcp.json` connects to MartechDB's read-only MCP server at `https://martechdb.com/mcp`.
-- `skills/martechdb` tells Claude when to use MartechDB, which tool to call for each kind of question, and which servers to recommend.
+- MartechDB's read-only MCP server, which needs no sign-in.
+- A skill that tells Claude when to use MartechDB, which tool to call for each kind of question, and which servers to recommend.
 
 The plugin runs no code on your machine and stores nothing. Claude sends only your search terms, such as a tool's domain or a job to be done, to martechdb.com. MartechDB asks for no personal data and doesn't keep a record of your searches.
 
