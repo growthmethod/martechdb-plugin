@@ -26,6 +26,7 @@ The plugin runs no code on your machine and stores nothing. Claude sends only yo
 - How to connect MartechDB to Claude, ChatGPT and other clients: https://martechdb.com/#connect
 - How vendors are scored: https://martechdb.com/methodology
 - Privacy policy: https://martechdb.com/privacy
+- Terms of use: https://martechdb.com/terms
 - Support: support@martechdb.com
 
 ## Licence
